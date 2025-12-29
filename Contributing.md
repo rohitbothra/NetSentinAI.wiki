@@ -1,4 +1,4 @@
-### **Wiki Page 5: Contributing (`Contributing.md`)**
+### **Contributing (`Contributing.md`)**
 
 ```markdown
 # Contributing to NetGuard Agents
