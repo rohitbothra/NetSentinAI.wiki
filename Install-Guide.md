@@ -1,4 +1,4 @@
-### **Wiki Page 3: Installation Guide (`Installation.md`)**
+### **Installation Guide (`Installation.md`)**
 
 ```markdown
 # Installation & Setup
