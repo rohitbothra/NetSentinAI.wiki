@@ -1,6 +1,6 @@
 # Welcome to NetGuard Agents
 
-**NetGuard Agents** is an open-source Multi-Agent System (MAS) designed to automate Tier-1 network security triage. By leveraging **Google Gemini 1.5**, this project introduces a novel approach to security operations: **Multi-Modal Forensics**.
+**NetGuard Agents** is an open-source Multi-Agent System (MAS) designed to automate Tier-1 network security triage. By leveraging **Google Gemini 2.5**, this project introduces a novel approach to security operations: **Multi-Modal Forensics**.
 
 Unlike traditional scripts that only parse text logs, NetGuard can "see" your network diagrams and "read" your packet captures simultaneously, allowing it to correlate physical infrastructure issues with traffic anomalies.
 
